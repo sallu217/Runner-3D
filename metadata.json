@@ -1,0 +1,6 @@
+{
+  "name": "Subway Runner 3D",
+  "description": "An action-packed, 3D Subway Surfers inspired endless runner with editable skins, power-ups, upgrades, sound, particle tracks, and detailed local stat tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
